@@ -1,0 +1,11 @@
+{
+  "title": "조앤박 블루베리",
+  "description": "당일 수확한 신선한 블루베리를 산지에서 바로 전해드립니다.",
+  "language": "ko",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.png"
+  }
+}
