@@ -13,7 +13,7 @@
 
 .review-hero-content > span {
   color: #263d75;
-  font: 700 13px "Inter:Semi Bold", sans-serif;
+  font: 700 15px "Inter:Semi Bold", sans-serif;
   letter-spacing: 2px;
 }
 
@@ -62,7 +62,7 @@
 
 .review-score > span {
   color: #555;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .review-score > strong {
@@ -79,7 +79,7 @@
 
 .review-score > small {
   color: #999;
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .review-score-bars {
@@ -94,7 +94,7 @@
   gap: 7px;
   margin: 4px 0;
   color: #888;
-  font-size: 11px;
+  font-size: 15px;
 }
 
 .review-score-row > div {
@@ -137,12 +137,12 @@
 
 .review-benefits strong {
   color: #444;
-  font-size: 11px;
+  font-size: 15px;
 }
 
 .review-benefits small {
   color: #999;
-  font-size: 10px;
+  font-size: 15px;
 }
 
 .review-controls {
@@ -167,7 +167,7 @@
   border-radius: 18px;
   color: #777;
   background: #fff;
-  font-size: 12px;
+  font-size: 15px;
   cursor: pointer;
 }
 
@@ -185,7 +185,7 @@
   color: #555;
   background: #fff;
   font: inherit;
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .review-list {
@@ -211,7 +211,7 @@
   border-radius: 50%;
   color: #fff;
   background: #7a8a73;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
 }
 
@@ -231,18 +231,18 @@
 
 .review-author strong {
   color: #3c465d;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .review-author time {
   color: #aaa;
-  font-size: 11px;
+  font-size: 15px;
 }
 
 .review-stars {
   margin: 4px 0 5px;
   color: #6656b3;
-  font-size: 13px;
+  font-size: 15px;
   letter-spacing: 1px;
 }
 
@@ -255,7 +255,7 @@
 .review-body {
   margin: 0;
   color: #616775;
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.65;
 }
 
@@ -271,7 +271,7 @@
   border-radius: 12px;
   color: #6656a5;
   background: #f1eff9;
-  font-size: 10px;
+  font-size: 15px;
 }
 
 .review-entry-aside {
@@ -308,7 +308,7 @@
   align-items: center;
   gap: 10px;
   color: #8990a0;
-  font-size: 11px;
+  font-size: 15px;
 }
 
 .review-reactions button {
@@ -348,7 +348,7 @@
   color: #666;
   background: #fff;
   font: inherit;
-  font-size: 12px;
+  font-size: 15px;
   cursor: pointer;
 }
 
@@ -396,7 +396,7 @@
 }
 
 .review-feature-image > div span {
-  font: 700 10px "Inter:Semi Bold", sans-serif;
+  font: 700 15px "Inter:Semi Bold", sans-serif;
   letter-spacing: 1px;
 }
 
@@ -424,7 +424,7 @@
 .review-faq h2 {
   margin: 0;
   color: #343e56;
-  font: 700 13px "Noto Sans KR:Bold", sans-serif;
+  font: 700 15px "Noto Sans KR:Bold", sans-serif;
 }
 
 .review-faq h2 {
@@ -434,7 +434,7 @@
 .review-gallery header > span,
 .review-faq header a {
   color: #777;
-  font-size: 11px;
+  font-size: 15px;
 }
 
 .review-faq header a {
@@ -503,7 +503,7 @@
   border-radius: 20px;
   color: #4b4382;
   background: #fff;
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 700;
 }
 
@@ -538,7 +538,7 @@
   }
 
   .review-hero p {
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .review-layout {
@@ -586,7 +586,7 @@
 
   .review-filters button {
     padding-inline: 10px;
-    font-size: 11px;
+    font-size: 15px;
   }
 
   .review-entry {
@@ -600,7 +600,7 @@
   }
 
   .review-body {
-    font-size: 11px;
+    font-size: 15px;
   }
 
   .review-sidebar {
