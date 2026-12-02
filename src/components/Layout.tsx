@@ -19,7 +19,7 @@ export default function Layout() {
       <main id="main-content"><Outlet /></main>
       <Footer />
       <button className="floating-chat" type="button" onClick={() => setChatOpen(true)}>
-        <img src="/assets/b9496.png" alt="" />
+        <img src={`${import.meta.env.BASE_URL}assets/b9496.png`} alt="" />
         <span className="sr-only">챗봇 열기</span>
       </button>
       <Chatbot open={chatOpen} onClose={() => setChatOpen(false)} />

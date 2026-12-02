@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 
-const assets = "/assets/";
+const assets = `${import.meta.env.BASE_URL}assets/`;
 const reviews = [
   {
     id: 1,

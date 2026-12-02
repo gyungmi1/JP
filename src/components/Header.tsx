@@ -54,15 +54,15 @@ export default function Header({ onChatOpen }: HeaderProps) {
         </nav>
         <div className="header-actions">
           <button type="button" onClick={() => setSearchOpen((value) => !value)}>
-            <img src="/assets/842e0.svg" alt="" />
+            <img src={`${import.meta.env.BASE_URL}assets/842e0.svg`} alt="" />
             <span>검색</span>
           </button>
           <button type="button">
-            <img src="/assets/7122f.svg" alt="" />
+            <img src={`${import.meta.env.BASE_URL}assets/7122f.svg`} alt="" />
             <span>로그인</span>
           </button>
           <Link className="cart-link" to="/cart" aria-label={`장바구니 ${itemCount}개`}>
-            <img src="/assets/ff35e.svg" alt="" />
+            <img src={`${import.meta.env.BASE_URL}assets/ff35e.svg`} alt="" />
             <span>장바구니</span>
             {itemCount > 0 && <span className="cart-count">{itemCount}</span>}
           </Link>

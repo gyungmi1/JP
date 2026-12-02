@@ -38,14 +38,14 @@ const returnNotes = [
   "접수 내용을 확인한 뒤 영업일 기준 1일 이내에 처리 방법을 안내드립니다.",
 ];
 
-const mainProductImage = "/assets/111aa.png";
+const mainProductImage = `${import.meta.env.BASE_URL}assets/111aa.png`;
 const galleryImages = [
-  "/assets/11aaa.png",
-  "/assets/22aaa.png",
-  "/assets/33aaa.png",
-  "/assets/44aaa.png",
+  `${import.meta.env.BASE_URL}assets/11aaa.png`,
+  `${import.meta.env.BASE_URL}assets/22aaa.png`,
+  `${import.meta.env.BASE_URL}assets/33aaa.png`,
+  `${import.meta.env.BASE_URL}assets/44aaa.png`,
 ];
-const storyImage = "/assets/8b676.png";
+const storyImage = `${import.meta.env.BASE_URL}assets/8b676.png`;
 
 export default function ProductDetailPage() {
   const [selectedVariant, setSelectedVariant] = useState(0);
@@ -204,7 +204,7 @@ export default function ProductDetailPage() {
       <section className="features content" aria-label="조앤박 블루베리 특징">
         {features.map((feature) => (
           <article key={feature.title}>
-            <img src={`/assets/${feature.image}`} alt="" />
+            <img src={`${import.meta.env.BASE_URL}assets/${feature.image}`} alt="" />
             <h2>{feature.title}</h2>
             <p>{feature.text}</p>
           </article>

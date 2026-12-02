@@ -1,4 +1,4 @@
-const assetPath = "/assets/";
+const assetPath = `${import.meta.env.BASE_URL}assets/`;
 
 const guideSections = [
   {

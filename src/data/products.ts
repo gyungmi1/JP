@@ -1,6 +1,6 @@
 import type { Product } from "../components/ProductCard";
 
-const assets = "/assets/";
+const assets = `${import.meta.env.BASE_URL}assets/`;
 
 export const products: Product[] = [
   { name: "메도우락 500g (대과)", image: `${assets}1111a.png`, badge: "생과 신상품", rating: "4.9" },

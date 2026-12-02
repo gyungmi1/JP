@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-const assets = "/assets/";
+const assets = `${import.meta.env.BASE_URL}assets/`;
 
 const promises = [
   { image: "aa111.png", title: "햇살과 물을 먼저", text: "자연의 흐름을 따라 정성껏 키웁니다." },

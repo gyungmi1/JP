@@ -4,7 +4,7 @@ import ProductCard from "../components/ProductCard";
 import SectionTitle from "../components/SectionTitle";
 import { products } from "../data/products";
 
-const assets = "/assets/";
+const assets = `${import.meta.env.BASE_URL}assets/`;
 
 const reviews = [
   { image: "79270.png", title: "블루베리가 탱글탱글하고 정말 맛있어요!", buyer: "구매자 서울 김*경" },

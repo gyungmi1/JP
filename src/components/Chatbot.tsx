@@ -21,7 +21,7 @@ export default function Chatbot({ open, onClose }: ChatbotProps) {
   return (
     <section className="chatbot" aria-label="챗봇 상담" aria-live="polite">
       <header>
-        <div><img src="/assets/b9496.png" alt="" /><strong>조앤박 챗봇</strong></div>
+        <div><img src={`${import.meta.env.BASE_URL}assets/b9496.png`} alt="" /><strong>조앤박 챗봇</strong></div>
         <button type="button" onClick={onClose} aria-label="챗봇 닫기">×</button>
       </header>
       <div className="chat-messages">
