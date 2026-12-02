@@ -498,13 +498,11 @@
   }
 
   .hero h1 {
-    max-width: 220px;
     font-size: 39px;
     letter-spacing: -1.5px;
   }
 
   .hero p {
-    max-width: 210px;
     margin-bottom: 34px;
     font-size: 16px;
     line-height: 1.6;

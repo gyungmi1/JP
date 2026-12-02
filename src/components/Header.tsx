@@ -28,7 +28,7 @@ export default function Header({ onChatOpen }: HeaderProps) {
   const submitSearch = (event: FormEvent) => {
     event.preventDefault();
     if (!query.trim()) return;
-    navigate(`/product?search=${encodeURIComponent(query.trim())}`);
+    navigate("/detail");
     setSearchOpen(false);
     setMenuOpen(false);
   };
