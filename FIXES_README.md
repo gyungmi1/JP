@@ -15,3 +15,10 @@
 6. `git push origin main`
 
 GitHub Actions가 성공한 뒤 `https://gyungmi1.github.io/JP/`에서 Ctrl+Shift+R로 강력 새로고침하세요.
+
+
+## 추가 수정: PNG/JPG 이미지가 배포에서 누락되는 문제
+- `.gitattributes`에서 PNG/JPG가 Git LFS 대상으로 지정되어 있습니다.
+- GitHub Actions의 `actions/checkout`은 기본적으로 LFS 파일을 자동 다운로드하지 않으므로 PNG가 LFS 포인터 상태로 빌드될 수 있습니다.
+- `.github/workflows/deploy.yml`의 Checkout 단계에 `lfs: true`를 추가했습니다.
+- GitHub 저장소에 이미지의 LFS 객체가 정상 업로드되어 있다는 전제에서, 다음 배포부터 실제 이미지 파일을 내려받아 `dist`에 포함합니다.
