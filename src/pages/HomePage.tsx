@@ -44,7 +44,7 @@ export default function HomePage() {
         <div className="content">
           <SectionTitle>이번 시즌 수확·배송 일정</SectionTitle>
           <div className="schedule-tabs" role="tablist" aria-label="수확 및 배송 일정">
-            {["1 수확 기간", "2 발송 일정", "3 주문 마감", "4 품절 안내"].map((item, index) => (
+            {["1 수확 기간", "2 발송 일정", "3 주문 마감"].map((item, index) => (
               <button
                 type="button"
                 role="tab"
@@ -61,7 +61,6 @@ export default function HomePage() {
             <article><strong>06월 ~ 07월</strong><span>시즌 한정</span></article>
             <article><strong>월~금 발송</strong><span>수확 후 당일 선별/발송</span></article>
             <article><strong>매일 <small>pm 3시</small>까지</strong><span>마감 후 주문은 다음 발송일</span></article>
-            <article><strong>품절 시 판매 종료</strong><span>재고 소진 시 주문 마감</span></article>
           </div>
         </div>
       </section>
