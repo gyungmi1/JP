@@ -8,6 +8,7 @@ import StorageGuidePage from "./pages/StorageGuidePage";
 import StoryPage from "./pages/StoryPage";
 import ReviewPage from "./pages/ReviewPage";
 import "./styles/common.css";
+import "./styles/login.css";
 import "./styles/cart.css";
 import "./styles/home.css";
 import "./styles/product-detail.css";
@@ -23,10 +24,7 @@ export default function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/cart" element={<CartPage />} />
           <Route path="/product" element={<ProductPage />} />
-          <Route
-            path="/storage"
-            element={<StorageGuidePage />}
-          />
+          <Route path="/storage" element={<StorageGuidePage />} />
           <Route path="/story" element={<StoryPage />} />
           <Route path="/review" element={<ReviewPage />} />
           <Route path="/detail" element={<ProductDetailPage />} />
