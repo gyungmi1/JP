@@ -37,3 +37,10 @@ GitHub Actions가 성공한 뒤 `https://gyungmi1.github.io/JP/`에서 Ctrl+Shif
 4. 배포 후 서브페이지에서 `Ctrl + Shift + R`로 강력 새로고침합니다.
 
 참고: 등록된 React Router 경로만 정상 표시됩니다. 프로젝트에 정의되지 않은 주소는 별도의 404 화면을 표시하도록 추가 구현해야 합니다.
+
+
+## GitHub Actions 배포 아티팩트 오류 수정
+- 업로드 단계의 아티팩트 이름을 `github-pages`로 명시했습니다.
+- 배포 전에 `dist/index.html` 및 `dist/404.html` 생성 여부를 검사하도록 추가했습니다.
+- 파일이 없으면 배포 단계까지 진행하지 않고 원인을 분명하게 표시합니다.
+- `actions/deploy-pages@v4`가 찾는 아티팩트 이름과 업로드 이름을 일치시켰습니다.

@@ -42,12 +42,20 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Verify Pages output
+        run: |
+          test -f dist/index.html || (echo "ERROR: dist/index.html was not created" && exit 1)
+          test -f dist/404.html || (echo "ERROR: dist/404.html was not created" && exit 1)
+          echo "GitHub Pages output is ready:"
+          ls -lah dist/index.html dist/404.html
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload artifact
+      - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages
           path: ./dist
 
       - name: Deploy
