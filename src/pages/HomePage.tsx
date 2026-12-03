@@ -61,9 +61,8 @@ export default function HomePage() {
             <article><strong>06월 ~ 07월</strong><span>시즌 한정</span></article>
             <article><strong>월~금 발송</strong><span>수확 후 당일 선별/발송</span></article>
             <article><strong>매일 <small>pm 3시</small>까지</strong><span>마감 후 주문은 다음 발송일</span></article>
-            <article><strong>품절 시 판매 종료</strong><span>다음 시즌 입고 알림 신청</span></article>
+            <article><strong>품절 시 판매 종료</strong><span>재고 소진 시 주문 마감</span></article>
           </div>
-          <button className="outline-button" type="button">품절 시 입고 알림 신청</button>
         </div>
       </section>
 
