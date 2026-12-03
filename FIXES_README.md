@@ -22,3 +22,18 @@ GitHub Actions가 성공한 뒤 `https://gyungmi1.github.io/JP/`에서 Ctrl+Shif
 - GitHub Actions의 `actions/checkout`은 기본적으로 LFS 파일을 자동 다운로드하지 않으므로 PNG가 LFS 포인터 상태로 빌드될 수 있습니다.
 - `.github/workflows/deploy.yml`의 Checkout 단계에 `lfs: true`를 추가했습니다.
 - GitHub 저장소에 이미지의 LFS 객체가 정상 업로드되어 있다는 전제에서, 다음 배포부터 실제 이미지 파일을 내려받아 `dist`에 포함합니다.
+
+## 추가 수정: 서브페이지 새로고침 시 404 오류 해결
+- React Router가 `BrowserRouter`를 사용하고 있어, 서브페이지 주소를 직접 새로고침하면 GitHub Pages가 해당 경로의 실제 파일을 찾다가 404를 반환할 수 있습니다.
+- `scripts/create-pages-fallback.mjs`를 추가했습니다.
+- `npm run build` 실행 후 생성된 `dist/index.html`을 `dist/404.html`로 자동 복사합니다.
+- GitHub Pages는 존재하지 않는 경로에 대해 `404.html`을 제공하므로, React 앱이 다시 실행되어 `/JP/cart`, `/JP/story` 등 등록된 서브페이지 경로를 React Router가 처리할 수 있습니다.
+- `.github/workflows/deploy.yml`은 기존처럼 `npm run build`를 실행하므로 별도 Actions 변경 없이 적용됩니다.
+
+### 재배포 방법
+1. 이 압축파일을 풀고 프로젝트 파일 전체를 기존 GitHub 저장소에 덮어씁니다.
+2. `git add .` → `git commit -m "Fix GitHub Pages subpage refresh 404"` → `git push origin main`
+3. GitHub 저장소의 **Actions** 탭에서 `Deploy to GitHub Pages` 작업이 초록색 체크로 완료되는지 확인합니다.
+4. 배포 후 서브페이지에서 `Ctrl + Shift + R`로 강력 새로고침합니다.
+
+참고: 등록된 React Router 경로만 정상 표시됩니다. 프로젝트에 정의되지 않은 주소는 별도의 404 화면을 표시하도록 추가 구현해야 합니다.
